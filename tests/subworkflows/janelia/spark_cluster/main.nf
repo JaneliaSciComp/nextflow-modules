@@ -1,5 +1,5 @@
-include { SPARK_START } from '../../../../subworkflows/janelia/spark_start/main.nf'
-include { SPARK_STOP  } from '../../../../subworkflows/janelia/spark_stop/main.nf'
+include { SPARK_START } from '../../../../subworkflows/janelia/spark_start'
+include { SPARK_STOP  } from '../../../../subworkflows/janelia/spark_stop'
 
 params.distributed = true
 

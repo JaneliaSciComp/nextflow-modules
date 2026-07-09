@@ -1,5 +1,5 @@
-include { DASK_START } from '../../../../subworkflows/janelia/dask_start/main.nf'
-include { DASK_STOP  } from '../../../../subworkflows/janelia/dask_stop/main.nf'
+include { DASK_START } from '../../../../subworkflows/janelia/dask_start'
+include { DASK_STOP  } from '../../../../subworkflows/janelia/dask_stop'
 
 params.distributed = true
 
