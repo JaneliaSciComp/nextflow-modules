@@ -51,7 +51,7 @@ workflow SPARK_START {
             def parallelism = n_spark_workers * executors_per_worker * tasks_per_executor
             def executor_memory_overhead_gb = (spark_executor_overhead_mem_gb as int) ?: 0
             def gb_per_cpu = (spark_gb_per_cpu as int) ?: 1
-            def worker_memory_gb = (spark_worker_mem_gb as int) ?: (worker_cpus * gb_per_cpu)
+            def worker_memory_gb = (spark_worker_mem_gb as int) ?: (worker_cpus * gb_per_cpu - 1)
             def executor_memory_gb = (spark_executor_mem_gb as int) ?: (executor_cpus * gb_per_cpu - executor_memory_overhead_gb)
             def driver_memory_gb = (spark_driver_mem_gb as int) ?: (spark_driver_cpus * gb_per_cpu - 1)
 
